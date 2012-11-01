@@ -9,6 +9,13 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## new in v0.2.0
+* **support for Websockets** on IIS 8 and Windows 8 or Windows Server 2012 [#205](https://github.com/tjanczuk/iisnode/issues/205)
+* improved support for node.js x64 [#178](https://github.com/tjanczuk/iisnode/issues/178)
+* improved diagnostics with iisnode-debug response header [#212](https://github.com/tjanczuk/iisnode/issues/212)
+* move to Visual Studio 2012 toolset [#204](https://github.com/tjanczuk/iisnode/issues/204)
+* bug fixes
+
 ## new in v0.1.21
 * support for Unicode file names [#179](https://github.com/tjanczuk/iisnode/issues/179)
 * fix IIS configuration schema in the iisnode-dev MSI package and add the log index template to the package [#185](https://github.com/tjanczuk/iisnode/issues/185)
