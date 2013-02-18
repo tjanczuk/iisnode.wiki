@@ -2,12 +2,22 @@
 
 ## downloads
 * [iisnode for iis 7 express (webmatrix)](http://go.microsoft.com/?linkid=9784329)
-* [iisnode for iis 7 (x64)](http://go.microsoft.com/?linkid=9784331)
-* [iisnode for iis 7 (x86)](http://go.microsoft.com/?linkid=9784330)
+* [iisnode for iis 7/8 (x64)](http://go.microsoft.com/?linkid=9784331)
+* [iisnode for iis 7/8 (x86)](http://go.microsoft.com/?linkid=9784330)
 * [other downloads](https://github.com/windowsazure/iisnode/downloads)
 
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
+
+## new in 0.2.3
+* support for configuring iisnode using environment variables [#220](https://github.com/tjanczuk/iisnode/issues/220)  
+* fix bug in interceptor file cleanup logic [#253](https://github.com/tjanczuk/iisnode/issues/253)  
+
+## new in 0.2.2
+* statically link standard C library, VC redist no longer required [#243](https://github.com/tjanczuk/iisnode/issues/243)  
+
+## new in 0.2.1
+* fix regression on Windows Server 2008 [#231](https://github.com/tjanczuk/iisnode/issues/231)  
 
 ## new in v0.2.0
 * **support for Websockets** on IIS 8 and Windows 8 or Windows Server 2012 [#205](https://github.com/tjanczuk/iisnode/issues/205)
