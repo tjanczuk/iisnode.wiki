@@ -9,6 +9,11 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## new in 0.2.4
+
+* fix in handling of large HTTP request headers [#266](https://github.com/tjanczuk/iisnode/issues/266)  
+* fix in handling of large file uploads and downloads [#255](https://github.com/tjanczuk/iisnode/issues/255)  
+
 ## new in 0.2.3
 * support for configuring iisnode using environment variables [#220](https://github.com/tjanczuk/iisnode/issues/220)  
 * fix bug in interceptor file cleanup logic [#253](https://github.com/tjanczuk/iisnode/issues/253)  
