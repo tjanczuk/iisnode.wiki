@@ -15,6 +15,9 @@ iisnode is a native IIS module that allows hosting of node.js applications in II
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## Important Topics
+[[Running 32bit Applications with 64bit IISNode]]
+
 ## releases
 [[iisnode releases]]
 
