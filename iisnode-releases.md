@@ -9,6 +9,20 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## new in 0.2.6 (codename Quincy)
+
+* stability and reliability improvements in auto-recycle and node.exe crash recovery
+* fix adding/removing of file watchers for auto-recycle [#273](https://github.com/tjanczuk/iisnode/issues/273)  
+* fix AV during graceful recycle of node.exe [#274](https://github.com/tjanczuk/iisnode/issues/274)  
+* avoid deadlock in graceful recycle and auto-update [#275](https://github.com/tjanczuk/iisnode/issues/275)  
+* fix AV during generation of iisnode-debug header while graceful recycle is in progress [#276](https://github.com/tjanczuk/iisnode/issues/276)  
+* fix request ref counting during graceful recycle of node.exe [#278](https://github.com/tjanczuk/iisnode/issues/278)  
+* fix deadlock during generation of iisnode-debug header while graceful recycle is in progress [#279](https://github.com/tjanczuk/iisnode/issues/279)  
+
+## new in 0.2.5
+
+* version 0.2.5 never shipped
+
 ## new in 0.2.4
 
 * fix in handling of large HTTP request headers [#266](https://github.com/tjanczuk/iisnode/issues/266)  
