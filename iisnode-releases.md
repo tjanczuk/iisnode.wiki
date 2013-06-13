@@ -9,6 +9,10 @@
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
 
+## new in 0.2.7 
+
+* ability to run iisnode 32-bit and 64-bit side by side on 64 bit systems (version matching the bitness of the the IIS worker process is automatically used at runtime) [#281](https://github.com/tjanczuk/iisnode/issues/281)  
+
 ## new in 0.2.6 (codename Quincy)
 
 * stability and reliability improvements in auto-recycle and node.exe crash recovery
