@@ -1,13 +1,24 @@
 # iisnode releases
 
 ## downloads
-* [iisnode for iis 7 express (webmatrix)](http://go.microsoft.com/?linkid=9784329)
-* [iisnode for iis 7/8 (x64)](http://go.microsoft.com/?linkid=9784331)
-* [iisnode for iis 7/8 (x86)](http://go.microsoft.com/?linkid=9784330)
+* [iisnode for iis 7 express (webmatrix)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-express-v0.2.11-x86.msi)
+* [iisnode for iis 7/8 (x64)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-full-v0.2.11-x64.msi)
+* [iisnode for iis 7/8 (x86)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-full-v0.2.11-x86.msi)
 * [other downloads](https://github.com/windowsazure/iisnode/downloads)
 
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
+
+## new in 0.2.11
+
+* Expand environment variables for settings in iisnode.yml 
+* Configurable debugger files location 
+* X-Forwarded-Proto header added when enableXFF setting is enabled.( see issue #265 )
+* Fixed urlrewrite functional test case - web.config had invalid characters that prevented IIS from reading the config.
+* Support for env variables in nodeProcessCommandLine value.
+* Issue #296 - query string lost when default document is used.
+* Close Directory handle if watched directory is deleted
+
 
 ## new in 0.2.7 
 
