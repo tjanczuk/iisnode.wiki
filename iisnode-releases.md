@@ -1,13 +1,30 @@
 # iisnode releases
 
 ## downloads
-* [iisnode for iis 7 express (webmatrix)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-express-v0.2.11-x86.msi)
-* [iisnode for iis 7/8 (x64)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-full-v0.2.11-x64.msi)
-* [iisnode for iis 7/8 (x86)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.11/iisnode-full-v0.2.11-x86.msi)
+* [iisnode for iis 7 express (webmatrix)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.21/iisnode-express-v0.2.21-x86.msi)
+* [iisnode for iis 7/8 (x64)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.21/iisnode-full-v0.2.21-x64.msi)
+* [iisnode for iis 7/8 (x86)](https://github.com/tjanczuk/iisnode/releases/download/v0.2.21/iisnode-full-v0.2.21-x86.msi)
 * [other downloads](https://github.com/windowsazure/iisnode/downloads)
 
 ## getting started
 Follow instructions in the [readme](https://github.com/tjanczuk/iisnode/blob/master/README.md). 
+
+
+## new in 0.2.21
+
+* Fix node-inspector integration - both old and new debugger work now.
+* Fix MSI to support installation on windows 10.
+* Increase NODE_PENDING_PIPE_INSTANCES to 5000 so that we dont have to worry about the default 4 max concurrent requests over named pipes within node.exe. This will prevent most of the iisnode pipe busy errors for applications with high request rate.
+
+## new in 0.2.17
+
+* Fixed Issue #24
+
+## new in 0.2.16:
+
+* tjanczuk#367 - Support sockjs framework.
+* Support idle page out.
+* Fix issue #382
 
 ## new in 0.2.11
 
